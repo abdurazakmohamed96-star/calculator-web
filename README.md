@@ -1,6 +1,6 @@
 # Calculator Web 🧮
 
-A simple calculator built with **HTML, CSS and JavaScript** by Abdurazak Mohamad, an Informatica student learning web development step by step.
+A simple calculator built with **HTML, CSS and JavaScript** by Aman Brown, an Informatica student learning web development step by step.
 
 ## Features
 - Addition, subtraction, multiplication and division
